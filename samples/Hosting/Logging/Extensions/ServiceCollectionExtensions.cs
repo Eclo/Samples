@@ -56,7 +56,7 @@ namespace nanoFramework.Logging
 
     public class LoggerFormat
     {
-        public string MessageFormatter(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
+        public static string MessageFormatter(string className, LogLevel logLevel, EventId eventId, string state, Exception exception)
         {
             string logstr = string.Empty;
             switch (logLevel)
